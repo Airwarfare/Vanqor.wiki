@@ -1,1 +1,1 @@
-Cool test, editing the wiki
+Strange
